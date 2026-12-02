@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.177](https://github.com/maxbrunet/automatic-timezoned/compare/v2.0.176...v2.0.177) (2026-12-02)
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#715](https://github.com/maxbrunet/automatic-timezoned/issues/715)) ([c864930](https://github.com/maxbrunet/automatic-timezoned/commit/c864930ba634144f189b2408f144cc8fdccdd9ca))
+
+### Build System
+
+* **deps:** update rust crate clap to v4.6.10 ([#716](https://github.com/maxbrunet/automatic-timezoned/issues/716)) ([4ae2ebc](https://github.com/maxbrunet/automatic-timezoned/commit/4ae2ebc0e25e33526f22dfa0788de01c5cecc9c1))
+
 ## [2.0.176](https://github.com/maxbrunet/automatic-timezoned/compare/v2.0.175...v2.0.176) (2026-11-28)
 
 ### Build System
