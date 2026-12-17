@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.178](https://github.com/maxbrunet/automatic-timezoned/compare/v2.0.177...v2.0.178) (2026-12-17)
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#719](https://github.com/maxbrunet/automatic-timezoned/issues/719)) ([d555a70](https://github.com/maxbrunet/automatic-timezoned/commit/d555a70ed379a00698a4e561a23c6a448e92118a))
+
+### Build System
+
+* **deps:** update rust crate env_logger to v0.11.13 ([#718](https://github.com/maxbrunet/automatic-timezoned/issues/718)) ([230fdee](https://github.com/maxbrunet/automatic-timezoned/commit/230fdee8e976924ab18a74c287b52830a871b31c))
+* **deps:** update rust crate zbus to v6.6.0 ([#717](https://github.com/maxbrunet/automatic-timezoned/issues/717)) ([9097c62](https://github.com/maxbrunet/automatic-timezoned/commit/9097c62ad20855a8a56ddfb4ae6d31f1d696d579))
+
 ## [2.0.177](https://github.com/maxbrunet/automatic-timezoned/compare/v2.0.176...v2.0.177) (2026-12-02)
 
 ### Miscellaneous Chores
