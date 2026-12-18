@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.179](https://github.com/maxbrunet/automatic-timezoned/compare/v2.0.178...v2.0.179) (2026-12-18)
+
+### Build System
+
+* **deps:** update rust crate tzf-rs to v2.3.1 ([#720](https://github.com/maxbrunet/automatic-timezoned/issues/720)) ([c0e5b79](https://github.com/maxbrunet/automatic-timezoned/commit/c0e5b79c17e7afabaff2d1556af7e1b9417cb474))
+
 ## [2.0.178](https://github.com/maxbrunet/automatic-timezoned/compare/v2.0.177...v2.0.178) (2026-12-17)
 
 ### Miscellaneous Chores
