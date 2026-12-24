@@ -80,7 +80,7 @@ checksum = "107d767ae7f210ff0fc54d5c3a5b82d419af40bac5d038cc0a8a85c1c9720d0c"
 
 [[package]]
 name = "automatic-timezoned"
-version = "2.0.179"
+version = "2.0.180"
 dependencies = [
  "clap",
  "env_logger",

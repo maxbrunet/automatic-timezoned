@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.180](https://github.com/maxbrunet/automatic-timezoned/compare/v2.0.179...v2.0.180) (2026-12-24)
+
+### Miscellaneous Chores
+
+* **deps:** update rust to v1.101.0 ([#722](https://github.com/maxbrunet/automatic-timezoned/issues/722)) ([9f49dce](https://github.com/maxbrunet/automatic-timezoned/commit/9f49dce5336ecf2a0c1535a9cf627571460b4fd5))
+* **renovate:** fix riscv-runner runner custom datasource ([#721](https://github.com/maxbrunet/automatic-timezoned/issues/721)) ([3d1c5bb](https://github.com/maxbrunet/automatic-timezoned/commit/3d1c5bbd6762ed0add50272cdc7227587f7f8185))
+
+### Build System
+
+* **deps:** update rust crate zbus to v6.7.0 ([#723](https://github.com/maxbrunet/automatic-timezoned/issues/723)) ([0df5436](https://github.com/maxbrunet/automatic-timezoned/commit/0df543636f70cf77b1506c108dfc9576b1e213f4))
+
 ## [2.0.179](https://github.com/maxbrunet/automatic-timezoned/compare/v2.0.178...v2.0.179) (2026-12-18)
 
 ### Build System
