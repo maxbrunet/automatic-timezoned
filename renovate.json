@@ -41,7 +41,7 @@
       "defaultRegistryUrlTemplate": "https://raw.githubusercontent.com/riseproject-dev/riscv-runner/main/.github/workflows/deploy-runner.yml",
       "format": "yaml",
       "transformTemplates": [
-        "{'releases': jobs.`build-images`.strategy.matrix.include.{'version': `os-version` & '-riscv'}, 'sourceUrl': 'https://github.com/riseproject-dev/riscv-runner', 'homepage': 'https://riscv-runners.riseproject.dev/'}"
+        "{'releases': jobs.`build-images`.strategy.matrix.`os-version`.{'version': $ & '-riscv'}, 'sourceUrl': 'https://github.com/riseproject-dev/riscv-runner', 'homepage': 'https://riscv-runners.riseproject.dev/'}"
       ]
     }
   },
