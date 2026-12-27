@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.181](https://github.com/maxbrunet/automatic-timezoned/compare/v2.0.180...v2.0.181) (2026-12-27)
+
+### Build System
+
+* **deps:** update rust crate zbus to v6.8.0 ([#724](https://github.com/maxbrunet/automatic-timezoned/issues/724)) ([878f42d](https://github.com/maxbrunet/automatic-timezoned/commit/878f42dc56f8a23f4b9d0088316dc67515e88616))
+
 ## [2.0.180](https://github.com/maxbrunet/automatic-timezoned/compare/v2.0.179...v2.0.180) (2026-12-24)
 
 ### Miscellaneous Chores
