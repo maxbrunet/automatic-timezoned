@@ -145,13 +145,13 @@ jobs:
         uses: cycjimmy/semantic-release-action@ad51787758d9654d5a75150a89a6fa9b3ccef95e # v8.1.4
         with:
           # renovate: datasource=npm depName=semantic-release
-          semantic_version: 25.0.9
+          semantic_version: 26.0.3
           dry_run: ${{ github.event_name == 'pull_request' }}
           extra_plugins: |
             conventional-changelog-conventionalcommits@9.3.1
-            @semantic-release/changelog@7.0.0
-            @semantic-release/exec@7.1.0
-            @semantic-release/git@11.0.1
+            @semantic-release/changelog@8.0.0
+            @semantic-release/exec@8.0.1
+            @semantic-release/git@12.0.0
         env:
           CARGO_REGISTRY_TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
